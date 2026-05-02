@@ -1,0 +1,12 @@
+node_modules/
+
+# Confidential — never commit these
+config.js
+*.xlsx
+*.xls
+*.csv
+FORM*.html
+
+# Playwright artifacts
+test-results/
+playwright-report/

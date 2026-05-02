@@ -1,0 +1,27 @@
+{
+  "name": "google-form-autofill",
+  "version": "1.0.0",
+  "description": "Auto-fill Google Forms from an Excel / CSV file using Playwright — supports multi-page forms, radio buttons, Likert scales, and the \"Other\" option.",
+  "main": "fill-form.js",
+  "keywords": [
+    "google-forms",
+    "playwright",
+    "automation",
+    "excel",
+    "csv",
+    "form-filler",
+    "survey",
+    "web-scraping"
+  ],
+  "author": "",
+  "license": "MIT",
+  "scripts": {
+    "start": "node fill-form.js",
+    "setup": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "csv-parse": "^5.5.6",
+    "playwright": "^1.44.0",
+    "xlsx": "^0.18.5"
+  }
+}
